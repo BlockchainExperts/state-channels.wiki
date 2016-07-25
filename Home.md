@@ -2,6 +2,7 @@
 
 ## Table of Contents
 * [Overview](#overview)
+* [The Contracts](#contracts)
 * [The Counterfactual Nature](#counterfactual)
 * [Meta Channels](#metaChannels)
 * [Design Paradigms](#design)
@@ -25,33 +26,49 @@ As the Ethereum network expands, an array of problems begin to arrise ranging fr
 <a name="contracts"></a>
 ## The Contracts
 ### Unanimous Consent Contract
+_To be written_
 ### Adjudicator
+_To be written_
 ### Rules
+_To be written_
 ### Lock Adjudicator
+_To be written_
 ### Lock Rules
+_To be written_
 ### Bulletin Board
+_To be written_
 ### Interested Bystanders
+_To be written_
 
 <a name="counterfactual"></a>
 ## The Counterfactual Nature
 ### Counterfactual Instantiation
 State Channels depend on an invisible trusted party to make sure that the participants of the channel are behaving honestly and fairly. This means that the blockchain--a trusted party due to its transparency and deterministic behaviour--will only be called if there is a need for it to sort out a disagreement between channel participants. This means that the Adjudicator, Rules, Lock Adjudicator, and Lock Rules contract do not even need to be instantiated unless a disagreement arises, minimizing transactions that would need to take place on the blockchain. 
 ### Counterfactual Verification
+_To be written_
 ### Counterfactual Addressing
+_To be written_
 
 <a name="metaChannels"></a>
 ## Meta Channels
+_To be written_
 
 <a name="design"></a>
 ## Design Paradigms
 ### Components of a Channelised Application
+_To be written_
 ### Bonding Channel Providers
+_To be written_
 
 <a name="privacy"></a>
 ## Privacy Techniques
 ### Data Availability Contest
+_To be written_
 ### Using the Lock Adjudicator
+_To be written_
 ### Within Meta Channels
+_To be written_
 
 <a name="rails"></a>
 ## High Speed Rails
+_To be written_
