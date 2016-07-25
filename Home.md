@@ -26,7 +26,7 @@ As the Ethereum network expands, an array of problems begin to arrise ranging fr
 <a name="contracts"></a>
 ## The Contracts
 ### Unanimous Consent Contract
-_To be written_
+The Unanimous Consent Contract allows the consenters of the State Channel to do anything they would like with the channel if and only if all consenters have given their consent. This contract allows for consenters to give their consent for a certain course of action however this consent cannot be retracted. Furthermore, once a motion has reached unanimous consent, it will only be executed if it has not been executed before to prevent replay attacks. If the consenters wish to perform the same action again, the motion must once again receive consent from all consenters.
 ### Adjudicator
 _To be written_
 ### Rules
