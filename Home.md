@@ -8,7 +8,7 @@
 * [Privacy Techniques](#privacy)
 * [High Speed Rails](#rails)
 
-<div id='overview' />
+<a name="overview"></a>
 ## Overview
 ### What are State Channels?
 State Channels allow the same security, privacy, trustless services as the Ethereum blockchain except with considerably less transaction fees (no transaction fees if parties are behaving honestly). 
@@ -22,13 +22,7 @@ A simple example of the use of State Channels can be conceived if two parties, A
 ### The Need For State Channels
 As the Ethereum network expands, an array of problems begin to arrise ranging from an increase of block collisions to the danger of very few individuals possessing the ability to run full nodes leading to centralization, the opposite of what blockchain technology aims to accomplish. State Channels offer a simple solution to this problem since they are able to operate with minimal on chain transactions while taking a majority of would be on chain transactions off chain. In addition, transactions within channels could be processed much faster than the average time it takes to mine a block and fees would be almost negligent.
 
-<div id='counterfactual' />
-## The Counterfactual Nature
-### Counterfactual Instantiation
-### Counterfactual Verification
-### Counterfactual Addressing
-
-<div id='contracts' />
+<a name="contracts"></a>
 ## The Contracts
 ### Unanimous Consent Contract
 ### Adjudicator
@@ -38,19 +32,26 @@ As the Ethereum network expands, an array of problems begin to arrise ranging fr
 ### Bulletin Board
 ### Interested Bystanders
 
-<div id='metaChannels' />
+<a name="counterfactual"></a>
+## The Counterfactual Nature
+### Counterfactual Instantiation
+State Channels depend on an invisible trusted party to make sure that the participants of the channel are behaving honestly and fairly. This means that the blockchain--a trusted party due to its transparency and deterministic behaviour--will only be called if there is a need for it to sort out a disagreement between channel participants. This means that the Adjudicator, Rules, Lock Adjudicator, and Lock Rules contract do not even need to be instantiated unless a disagreement arises, minimizing transactions that would need to take place on the blockchain. 
+### Counterfactual Verification
+### Counterfactual Addressing
+
+<a name="metaChannels"></a>
 ## Meta Channels
 
-<div id='design' />
+<a name="design"></a>
 ## Design Paradigms
 ### Components of a Channelised Application
 ### Bonding Channel Providers
 
-<div id='privacy' />
+<a name="privacy"></a>
 ## Privacy Techniques
 ### Data Availability Contest
 ### Using the Lock Adjudicator
 ### Within Meta Channels
 
-<div id='rails' />
+<a name="rails"></a>
 ## High Speed Rails
