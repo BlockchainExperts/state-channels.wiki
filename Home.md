@@ -28,22 +28,22 @@ As the Ethereum network expands, an array of problems begin to arrise ranging fr
 ### Unanimous Consent Contract
 The Unanimous Consent Contract allows the consenters of the State Channel to do anything they would like with the channel if and only if all consenters have given their consent. This contract allows for consenters to give their consent for a certain course of action however this consent cannot be retracted. Furthermore, once a motion has reached unanimous consent, it will only be executed if it has not been executed before to prevent replay attacks. If the consenters wish to perform the same action again, the motion must once again receive consent from all consenters.
 ### Adjudicator
-_To be written_
-### Rules
-_To be written_
+A potential problem with State Channels is its handling of information withholding attacks. The blockchain has no way of knowing whether the last state that it received is indeed the last state that was signed. The Adjudicator contract makes information withholding attacks more difficult by enforcing a timeout between when it asks for information and when it receives the information. This way if Alice is maliciously withholding the latest state from the blockchain, Bob has enough time to send in a more recent state. Once the timeout has expired, the latest state sent is assumed to be the final state. It is possible to avoid waiting for the timeout expire if all consenters send in a state with a nonce equaling the maximum value for an unsigned integer to indicate the finality of the state.
 ### Lock Adjudicator
-_To be written_
-### Lock Rules
-_To be written_
+The Lock Adjudicator contract is a special type of Adjudicator that uses the Bulletin Board contract in order to determine which sub Adjudicator to use. The Lock Adjudicator allows for the State Channel to simultaneously be used for different purposes. For example, Alice and Bob could have a payment channel open while they play tic tac toe with each other while they play mahjong with Carol and Dave.
 ### Bulletin Board
-_To be written_
+The Bulletin Board holds a counterfactual registry of the sub Adjudicators so that the Lock Adjudicator can counterfactually closeout a sub Adjudicator.
+### Rules
+The Rules contract is called by the Adjudicator contract if someone has violated the terms and conditions of the state channel. Rules will check that someone was against the terms and conditions set in motion and will return its ruling to its corresponding Adjudicator.
+### Lock Rules
+The Lock Rules contract is a special type of Rules that is connected to the Lock Adjudicator.
 ### Interested Bystanders
-_To be written_
+Interested Bystanders could potentially be controlled by a contract. The Interested Bystanders would be able to consent or sign transactions on behalf of a consenter if the consenter has disconnected. It is important to make sure that the Interested Bystanders do not call the blockchain unnecessarily and that they cannot consent instead of a consenter who is available.
 
 <a name="counterfactual"></a>
 ## The Counterfactual Nature
 ### Counterfactual Instantiation
-State Channels depend on an invisible trusted party to make sure that the participants of the channel are behaving honestly and fairly. This means that the blockchain--a trusted party due to its transparency and deterministic behaviour--will only be called if there is a need for it to sort out a disagreement between channel participants. This means that the Adjudicator, Rules, Lock Adjudicator, and Lock Rules contract do not even need to be instantiated unless a disagreement arises, minimizing transactions that would need to take place on the blockchain. 
+State Channels depend on an invisible trusted party to make sure that the participants of the channel are behaving honestly and fairly. This means that the blockchain--a trusted party due to its transparency and deterministic behaviour--will only be called if there is a need for it to sort out a disagreement between channel participants. As a result, the Adjudicator, Rules, Lock Adjudicator, and Lock Rules contract do not need to be instantiated, simply the threat of their instantiation is enough to keep participants honest.
 ### Counterfactual Verification
 _To be written_
 ### Counterfactual Addressing
