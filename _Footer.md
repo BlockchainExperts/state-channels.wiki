@@ -1,1 +1,1 @@
-Written by the Ledger Labs co-ops of Spring 2016. This content is freely available under CC BY-SA 4.0.
+Written by Jeff Coleman, Denton Liu, and/or Anna Wang at Ledger Labs. This content is freely available under CC BY-SA 4.0.
