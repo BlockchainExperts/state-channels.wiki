@@ -1,5 +1,6 @@
 # Menu
 * [Home][home]
+* [Example State Channel][stateChannelExample]
 * [State Channel Contracts][stateChannelContracts]
 * [Counterfactual Terminology][counterfactualTerminology]
 * [Meta Channels][metaChannels]
@@ -7,6 +8,7 @@
 * [Privacy Techniques][privacyTechniques]
 
 [home]: https://github.com/ledgerlabs/state-channels/wiki
+[stateChannelExample]: https://github.com/ledgerlabs/state-channels/wiki/Example-State-Channel
 [stateChannelContracts]: https://github.com/ledgerlabs/state-channels/wiki/State-Channel-Contracts
 [counterfactualTerminology]: https://github.com/ledgerlabs/state-channels/wiki/Counterfactual-Terminology
 [metaChannels]: https://github.com/ledgerlabs/state-channels/wiki/Meta-Channels
