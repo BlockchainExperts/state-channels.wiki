@@ -1,0 +1,7 @@
+A simple example for the use of state channels can be conceived if two parties, Alice and Bob, decide to play a game of Tic Tac Toe together for money. Alice and Bob would open up a state channel with each other by writing up a smart contract and locking up their bets using this smart contract, as illustrated in Figure 1.  (Alternatively, they may construct the arrangement within an already open channel or by connecting across several intermediate channels in a [meta-channel](https://github.com/ledgerlabs/state-channels/wiki/Meta-Channels)).
+
+<ins>Figure 1: Playing Tic Tac Toe on State Channels</ins>
+
+![Diagram of Tic Tac Toe on State Channels](https://raw.githubusercontent.com/ledgerlabs/state-channels/master/wiki/StateChannelExample.png)
+
+Now, instead of telling the blockchain each and every one of their Tic Tac Toe moves, they simply sign transactions between them with their corresponding moves. The key part is that the transactions are never published to the blockchain if both parties behave honestly, saving the network from doing extraneous calculations. If however, one party behaves dishonestly by going offline and is thus not able to sign any transactions, the other party can publish the latest transaction that was signed by both parties and the blockchain will fairly decide where the initial bets go in a deterministic way. 
