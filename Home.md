@@ -1,13 +1,10 @@
 # State Channels Wiki
 
-### What are State Channels?
-State Channels allow the same security, privacy, trustless services as the Ethereum blockchain except with considerably less transaction fees and a more enjoyable user experience. 
+### Introduction to the wiki
+State channels are an important technique for [allowing some blockchain operations to be conducted off of the blockchain, while retaining or even improving the underlying security guarantees that a blockchain offers](http://www.jeffcoleman.ca/state-channels/).  In particular, state channels can be used to significantly improve the performance and privacy of interactions between a designated group of people, while significantly reducing transaction costs.  They can be applied to payments, smart contracts, and many other scenarios.
 
-<ins>Figure 1: Playing Tic Tac Toe on State Channels</ins>
+This wiki serves as a public repository of knowledge on state channels and related topics.  It was created by Jeff Coleman, Denton Liu, and Anna Wang at Ledger Labs, and includes concepts and techniques developed at Ledger Labs during 2014-2015.  It is still under construction and may contain significant errors and omissions.  Content is CC BY-SA 4.0 licensed.
 
-![Diagram of Tic Tac Toe on State Channels](https://raw.githubusercontent.com/ledgerlabs/state-channels/master/wiki/StateChannelExample.png)
+A companion project, [Toy State Channels](https://github.com/ledgerlabs/toy-state-channels), is also under development and aims to offer an example implementation of a fully abstracted state channel.  A fully abstracted state channel should be capable of undertaking any possible channelised interactions (in series or in parallel) without the need for further on-chain operations beyond the initial one-time "locking" of state.
 
-A simple example of the use of State Channels can be conceived if two parties, Alice and Bob decide to play a game of Tic Tac Toe together for money. Alice and Bob would open up a State Channel with each other by writing up a smart contract and lock up their bets using this smart contract, as illustrated in Figure 1. Then, instead of telling the blockchain each and every one of their Tic Tac Toe moves, they simply sign transactions between them with their corresponding moves. The key part is that the transactions are never published to the blockchain if both parties behave honestly, saving the network from doing extraneous calculations. If however, one party behaves dishonestly by going offline and is thus not able to sign any transactions, the other party can publish the latest transaction that was signed by both parties and the blockchain will fairly decide where the initial bets go in a deterministic way. 
-
-### The Need For State Channels
-As the Ethereum network expands, an array of problems begin to arise ranging from an increase of block collisions to the danger of very few individuals possessing the ability to run full nodes leading to Ethereum's worst nightmare: centralization. State Channels offer a simple solution to this problem since they are able to operate with minimal on chain transactions while taking a majority of would be on chain transactions off chain. In addition, transactions within channels could be processed much faster than the average time it takes to mine a block and fees would be almost negligent.
+To learn more about state channels, read [this](http://www.jeffcoleman.ca/state-channels/) introductory blog post, or peruse the articles on the right.
