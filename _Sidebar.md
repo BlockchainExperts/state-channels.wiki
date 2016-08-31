@@ -7,6 +7,7 @@
 * [Meta Channels][metaChannels]
 * [Design Paradigms][designParadigms]
 * [Privacy Techniques][privacyTechniques]
+* [Mantras of the State Channel][mantrasOfTheStateChannel]
 
 [home]: https://github.com/ledgerlabs/state-channels/wiki
 [stateChannelExample]: https://github.com/ledgerlabs/state-channels/wiki/Example-State-Channel
@@ -16,3 +17,4 @@
 [metaChannels]: https://github.com/ledgerlabs/state-channels/wiki/Meta-Channels
 [designParadigms]: https://github.com/ledgerlabs/state-channels/wiki/Design-Paradigms
 [privacyTechniques]: https://github.com/ledgerlabs/state-channels/wiki/Privacy-Techniques
+[mantrasOfTheStateChannel]: https://github.com/ledgerlabs/state-channels/wiki/Mantras-of-the-State-Channel
