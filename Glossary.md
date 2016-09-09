@@ -1,4 +1,5 @@
-###compliant###: we call a participant in some protocol or application "compliant" if they do not deviate from the behaviour designated as "correct" in the protocol or modify the application away from its original specification.
+###compliant:###
+we call a participant in some protocol or application "compliant" if they do not deviate from the behaviour designated as "correct" in the protocol or modify the application away from its original specification.
 
 **fair**: we say that a protocol or interaction is "fair" if there is no disadvantage to behaving "correctly" (however the protocol defines that).  In other words, there is no "defecting strategy" which a malicious adversary can employ to depart from "correct behaviour" to the disadvantage of a compliant entity.
 
