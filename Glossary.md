@@ -1,3 +1,4 @@
+***
 ####compliant:####
 we call a participant in some protocol or application "compliant" if they do not deviate from the behaviour designated as "correct" in the protocol or modify the application away from its original specification.
 ***
@@ -15,3 +16,4 @@ trust is the ability for another entity to disadvantage you.  If "A" trusts "B",
 ***
 ####trust free / trustless:####
 a protocol or application is considered trust free if all other participants can be replaced by malicious adversaries without increasing the risk of loss or harm to a compliant participant.
+***
