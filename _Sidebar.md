@@ -8,6 +8,7 @@
 * [Design Paradigms][designParadigms]
 * [Privacy Techniques][privacyTechniques]
 * [Mantras of the State Channel][mantrasOfTheStateChannel]
+* [The Limitations of State Channels][limitationsOfStateChannels]
 
 [home]: https://github.com/ledgerlabs/state-channels/wiki
 [stateChannelExample]: https://github.com/ledgerlabs/state-channels/wiki/Example-State-Channel
@@ -18,3 +19,4 @@
 [designParadigms]: https://github.com/ledgerlabs/state-channels/wiki/Design-Paradigms
 [privacyTechniques]: https://github.com/ledgerlabs/state-channels/wiki/Privacy-Techniques
 [mantrasOfTheStateChannel]: https://github.com/ledgerlabs/state-channels/wiki/Mantras-of-the-State-Channel
+[limitationsOfStateChannels]: https://github.com/ledgerlabs/state-channels/wiki/The-Limitations-of-State-Channels
