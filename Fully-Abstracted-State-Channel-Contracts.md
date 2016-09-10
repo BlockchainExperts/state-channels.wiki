@@ -1,3 +1,7 @@
+### Introduction
+
+*To be completed*
+
 ### Unanimous Consent Contract
 Unanimous Consent Contracts allow the consenters of the State Channel to do as they please with the channel if and only if all consenters have given their consent. These contracts allows for consenters to irreversibly give their consent for a certain course of action. Furthermore, once a motion has reached unanimous consent, it will only be executed if it has not been executed before to prevent replay attacks. If the consenters wish to perform the same action again, the motion must once again receive consent from all consenters.
 ### Adjudicator
