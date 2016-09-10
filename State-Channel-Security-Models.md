@@ -17,10 +17,16 @@ A state channel exists in relation to an underlying secure blockchain layer.  At
 
 Failures in the above guarantees, while highly relevant to actual state channel security, are considered out of scope in the following models.  In addition to assuming these guarantees always hold, it is also useful to keep in mind a set of working guidelines and considerations that can impact security models substantially
 
-* Differing roles within a state channel have significant implications 
-* Channel users will not be highly available.  They will be frequently disconnected and offline, often for large periods of time.
+* Differing roles within a state channel have significant implications for the appropriate chose of security parameters.  For example, channel users will not in general be highly available.  They will be frequently disconnected and offline, often for large periods of time.  By contrast channel *providers* **are** likely to be highly available, with redundant and resilient infrastructure.  They may even be "availability bonded" so that they incur financial penalties for failing to be as available as they have promised to be.
+
+* On chain operations are, in general, quite expensive compared to off-chain operations.
+
+* The processing of cheap, automatable tasks in return for financial reward is likely to be heavily oversupplied.  Hence we assume here that an efficient market for such problems exists and do not worry about specifying a particular participant to fill this role.
+
+*To be completed*
 
 
 ###Security models
 
 *To be completed*
+
