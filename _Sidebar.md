@@ -12,7 +12,7 @@
 [home]: https://github.com/ledgerlabs/state-channels/wiki
 [stateChannelExample]: https://github.com/ledgerlabs/state-channels/wiki/Example-State-Channel
 [fullyAbstractedChannels]: https://github.com/ledgerlabs/state-channels/wiki/Fully-Abstracted-State-Channels
-[fullyAbstracedStateChannelContracts]: https://github.com/ledgerlabs/state-channels/wiki/Fully-Abstracted-State-Channel-Contracts
+[fullyAbstractedStateChannelContracts]: https://github.com/ledgerlabs/state-channels/wiki/Fully-Abstracted-State-Channel-Contracts
 [counterfactualTerminology]: https://github.com/ledgerlabs/state-channels/wiki/Counterfactual-Terminology
 [metaChannels]: https://github.com/ledgerlabs/state-channels/wiki/Meta-Channels
 [designParadigms]: https://github.com/ledgerlabs/state-channels/wiki/Design-Paradigms
