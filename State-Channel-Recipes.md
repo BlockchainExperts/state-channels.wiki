@@ -1,0 +1,21 @@
+*Under construction!*
+
+*Todo:*
+
+Counterfactually instantiating a contract
+
+Making a counterfactual call to a contract
+
+Initialising a simple state channel with a single payment subchannel
+
+Securely closing out a payment subchannel
+
+Adding a tic tact toe game subchannel to a state channel
+
+Adding a high speed rails subchannel to a state channel
+
+Initialising a simple metachannel with a single payment subchannel
+
+Securely closing out a subchannel on a metachannel
+
+Securely closing out a metachannel
