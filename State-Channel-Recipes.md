@@ -10,7 +10,7 @@ Making a counterfactual call to a contract
 
 Securely closing out a payment subchannel
 
-Adding a tic tact toe game subchannel to a state channel
+Adding a tic tac toe game subchannel to a state channel
 
 Adding a high speed rails subchannel to a state channel
 
