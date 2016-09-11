@@ -18,7 +18,8 @@ Here are the properties we would like in a generalised state channel design:
 * Support for arbitrary parallel subchannels (i.e. closing out one operation while continuing another without interruption)
 * Creation of new subchannel types without any on-chain operation
 * Support for privacy-preserving operations and techniques
-* On-chain component(s) that can remain unchanged for year-like timescales
+* State and/or number of responses does not needlessly balloon over time (which would present a [DoS](https://github.com/ledgerlabs/state-channels/wiki/Glossary#denial-of-service) vector)
+* On-chain component(s) can remain unchanged for year-like timescales
 
 
 ###Our approach
