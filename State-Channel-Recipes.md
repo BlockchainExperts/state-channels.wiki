@@ -2,7 +2,7 @@
 
 *Todo:*
 
-Counterfactually instantiating a contract
+[Counterfactually instantiating a contract](https://github.com/ledgerlabs/state-channels/wiki/Recipe:-Counterfactually-instantiating-a-contract)
 
 Making a counterfactual call to a contract
 
