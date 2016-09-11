@@ -21,7 +21,7 @@ Failures in the above guarantees, while highly relevant to actual state channel 
 
 * On chain operations are, in general, quite expensive compared to off-chain operations.
 
-* The processing of cheap, automatable tasks in return for financial reward is likely to be heavily oversupplied.  Hence we assume here that an efficient market for such problems exists and do not worry about specifying a particular participant to fill this role.
+* The processing of cheap, automatable tasks in return for financial reward is likely to be heavily oversupplied.  Hence we assume here that an efficient market for such problems exists and do not worry about specifying a particular participant to fill this role (for example, in [counterfactual verification](https://github.com/ledgerlabs/state-channels/wiki/Counterfactual-Terminology#counterfactual-verification)).
 
 *To be completed*
 
