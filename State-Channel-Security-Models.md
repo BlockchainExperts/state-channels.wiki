@@ -6,7 +6,7 @@ This page describes a few of the many security models which seem to prove useful
 
 ### Baseline assumptions
 
-A state channel exists in relation to an underlying secure blockchain layer.  At minimum this layer must provide:
+A state channel exists in relation to one or more underlying secure blockchain layers.  At minimum these layers must provide:
 
 * Some set of digital state to which channel participants ascribe value (e.g. digital currency, digital identities, authorisations and permissions, etc.)
 * A sufficiently complex, ideally [Turing complete](https://en.wikipedia.org/wiki/Turing_completeness) instruction set can be used to control and/or modify the valued state.  Efficient support for relevant cryptographic operations (such as digital signatures, cryptographic hash functions, etc.) is key.
