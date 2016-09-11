@@ -5,6 +5,6 @@ State channels are an important technique for [allowing some blockchain operatio
 
 This wiki serves as a public repository of knowledge on state channels and related topics.  It was created at [Ledger Labs](http://ledgerlabs.com/), and includes concepts and techniques developed there during 2015-2016.  It is still under construction and may contain significant errors and omissions.
 
-A companion project, [Toy State Channels](https://github.com/ledgerlabs/toy-state-channels), is also under development and aims to offer an example implementation of a fully abstracted state channel.  A fully abstracted state channel should be capable of undertaking any possible channelised interactions (in series or in parallel) without the need for further on-chain operations beyond the initial one-time "locking up" of state.
+A companion project, [Toy State Channels](https://github.com/ledgerlabs/toy-state-channels), is also under development and aims to offer an example implementation of a fully abstracted state channel on Ethereum.  A fully abstracted state channel should be capable of undertaking any possible channelised interactions (in series or in parallel) without the need for further on-chain operations beyond the initial one-time "locking up" of state.
 
 To learn more about state channels, read [this introductory blog post](http://www.jeffcoleman.ca/state-channels/), or peruse the articles on the right.
