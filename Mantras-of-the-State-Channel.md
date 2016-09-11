@@ -1,3 +1,4 @@
+####"Don't put it on the chain unless it needs to be on the chain"
 ####"Off-chain consent is not revocable without unanimous consent."
 ####"The upper-bound of work that one party can force upon another is that of doing it purely on-chain."
 ####"A state channel should not cost more than doing it on-chain."
