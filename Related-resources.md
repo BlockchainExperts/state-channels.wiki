@@ -1,0 +1,1 @@
+The [Raiden](https://github.com/raiden-network/raiden) network aims to bring hub and spoke channelised assets to the Ethereum platform.
