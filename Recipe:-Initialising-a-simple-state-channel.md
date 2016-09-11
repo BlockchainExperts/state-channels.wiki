@@ -16,4 +16,4 @@ An [adjudicator](https://github.com/ledgerlabs/toy-state-channels/blob/master/co
 6. Counterfactually make a lookup of the payment channel adjudicator's state, ensure that it's frozen, read the array, and pay out each respective value's worth in the array to A,B,...
 7. A can now safely deposit their initial amount on-chain.
 8. Repeat steps 5 and 7 for B,... with the successive slots in the payment channel adjudicator state array.
-9. The payment subchannel is now configured!  To send money between participants, sign commitments to calls that  increment the payment channel adjudicator nonce and adjust the arrray values to reflect the intended transfer.
+9. The payment subchannel is now configured!  To send money between participants, sign commitments to calls that  increment the payment channel adjudicator nonce and adjust the array values to reflect the intended transfer.
