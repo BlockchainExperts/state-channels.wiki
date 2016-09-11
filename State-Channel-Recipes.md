@@ -6,7 +6,7 @@ Counterfactually instantiating a contract
 
 Making a counterfactual call to a contract
 
-Initialising a simple state channel with a single payment subchannel
+[Initialising a simple state channel with a single payment subchannel](https://github.com/ledgerlabs/state-channels/wiki/Recipe:-Initialising-a-simple-state-channel)
 
 Securely closing out a payment subchannel
 
