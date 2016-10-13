@@ -15,7 +15,7 @@ a theoretical participant in a protocol or application who will never choose opt
 a theoretical participant in a protocol or application who will choose option or strategy "a" over option or strategy "b" if it increases the costs/harm or reduces the gains/benefit of another actor (usually a specifically designated one).
 ***
 ####trust:####
-trust is the ability for another entity to disadvantage you.  If "A" trusts "B", then this means that B can perform an action without A's consent which would cause A harm or loss.
+trust is the ability for one entity to disadvantage another.  If "A" trusts "B", then this means that B can perform an action without A's consent which would cause A harm or loss.
 ***
 ####trust free / trustless:####
 a protocol or application is considered trust free if all other participants can be replaced by malicious adversaries without increasing the risk of loss or harm to a compliant participant.
