@@ -17,7 +17,7 @@ A state channel exists in relation to one or more underlying secure blockchain l
 
 Failures in the above guarantees, while highly relevant to actual state channel security, are considered out of scope in the following models.  In addition to assuming these guarantees always hold, it is also useful to keep in mind a set of working guidelines and considerations that can impact security models substantially
 
-* Differing roles within a state channel have significant implications for the appropriate chose of security parameters.  For example, channel users will not in general be highly available.  They will be frequently disconnected and offline, often for large periods of time.  By contrast channel *providers* **are** likely to be highly available, with redundant and resilient infrastructure.  They may even be "availability bonded" so that they incur financial penalties for failing to be as available as they have promised to be.
+* Differing roles within a state channel have significant implications for the appropriate choice of security parameters.  For example, channel users will not in general be highly available.  They will be frequently disconnected and offline, often for large periods of time.  By contrast channel *providers* **are** likely to be highly available, with redundant and resilient infrastructure.  They may even be "availability bonded" so that they incur financial penalties for failing to be as available as they have promised to be.
 
 * On chain operations are, in general, quite expensive compared to off-chain operations.
 
@@ -30,3 +30,24 @@ Failures in the above guarantees, while highly relevant to actual state channel 
 
 *To be completed*
 
+###Comparing state channel security models with blockchain security models
+
+When comparing a state channel mechanism with a reference mechanism which takes place purely on a blockchain, with no direct actions taken amongst participants directly, there are several broad classes of categorisation to be made, including:
+
+####strictly improved
+The ideal situation is that a state channel protocol offers no possible disadvantage to a participant when compared with its fully on-chain alternative.  Protocols may be strictly improved only for a particular party / set of parties, or for all participants in the protocol.
+
+####strictly improved within bounds X
+The next best outcome is the same as above, except that a maximum disadvantage of X (typically very small) may be incurred relative to the specifically referenced on-chain alternative.  Ideally this disadvantage should occur infrequently (if at all) in the context where the protocol is to be deployed, yielding a net improvement in practice.  As before, improvements and bounds may apply only to specific participants.
+
+####improved under some model X
+Alternatively, while a state channel protocol might not offer strict or strict within tight bounds improvement compared to an on-chain alternative, it may offer improved outcomes under some specific model, such as when all participants are strict [local maximisers](https://github.com/ledgerlabs/state-channels/wiki/Glossary#local-maximiser).  Provided that the model is appropriate to the context in which the protocol is deployed, it may then offer real advantages for particular participants when compared with the on-chain alternative.
+
+####empirically better
+The weakest possible position in which a state channel protocol may remain viable is if it proves advantageous in some real world context despite significant trade-offs or theoretical weakness, perhaps by relying on the [altruism](https://github.com/ledgerlabs/state-channels/wiki/Glossary#altruistic) of participants.  In general, a protocol which proves empirically better in some context should be able to be converted to the previous category by formally specifying the model under which it is improved.  Mere empirical performance in and of itself, while useful in guiding the design process, does not constitute a security model.
+
+####empirically worse
+An improperly designed state channel protocol may, despite theoretical soundness, prove to under-perform an on-chain alternative, perhaps due to an inappropriate choice of model.  Such protocols should be scrapped or re-worked.
+
+####strictly worse
+In some cases, a state channel protocol may offer only disadvantages when compared with an on-chain alternative.  Because state channels depend on the existence of a working blockchain layer, there is never any reason to operate a strictly worse state channel protocol.  Such a mechanism should be scrapped or fixed.
