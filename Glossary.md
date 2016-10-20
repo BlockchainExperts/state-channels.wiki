@@ -1,6 +1,7 @@
 ***
 ####altruistic:####
 we call a participant in some protocol or application "altruistic" if they are willing to perform an action or actions that benefit a protocol or its participants despite that action or actions incurring a cost to themselves.  While protocols should not generally *rely on* altruistic participants, this term is useful when describing how a protocol might *take advantage of* the presence of one or more altruistic participants.  The altruism of a participant will typically be bounded by some maximum of costs they are willing to incur, in which case we may refer to them as "boundedly altruistic".
+***
 ####compliant:####
 we call a participant in some protocol or application "compliant" if they do not deviate from the behaviour designated as "correct" in the protocol or modify the application away from its original specification.
 ***
