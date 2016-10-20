@@ -16,6 +16,9 @@ a theoretical participant in a protocol or application who will never choose opt
 ####malicious adversary:####
 a theoretical participant in a protocol or application who will choose option or strategy "a" over option or strategy "b" if it increases the costs/harm or reduces the gains/benefit of another actor (usually a specifically designated one).
 ***
+####preplay attack:####
+when a counterparty in a state channel tries to publish an outdated agreement to the on-chain adjudication mechanism
+***
 ####trust:####
 trust is the ability for another entity to disadvantage you.  If "A" trusts "B", then this means that B can perform an action without A's consent which would cause A harm or loss.
 ***
